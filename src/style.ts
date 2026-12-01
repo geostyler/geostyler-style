@@ -495,6 +495,11 @@ export interface TextSymbolizer extends BasePointSymbolizer {
    * Wrap the text to not exceed the given length in pixels.
    */
   wrap?: number;
+  /**
+   * The priority of the label when it competes with other labels for space.
+   * Labels with a higher priority are placed first.
+   */
+  priority?: Expression<number>;
 }
 
 /**
