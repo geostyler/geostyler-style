@@ -500,6 +500,10 @@ export interface TextSymbolizer extends BasePointSymbolizer {
    * Labels with a higher priority are placed first.
    */
   priority?: Expression<number>;
+  /**
+   * A graphic displayed behind the label text, e.g. a highway shield.
+   */
+  graphic?: PointSymbolizer;
 }
 
 /**
