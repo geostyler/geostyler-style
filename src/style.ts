@@ -151,6 +151,13 @@ export interface BaseSymbolizer {
    * Defines which geometry to take or how to apply the geometry to this symbolizer.
    */
   geometry?: Expression<Geometry|string>;
+  /**
+   * Renderer specific options without an equivalent property in this style
+   * definition, e.g. the GeoServer `<VendorOption>`s of an SLD, as name/value pairs.
+   * Parsers keep the values as they are, so they can be written back unchanged,
+   * and ignore the options they do not support.
+   */
+  vendorOptions?: Record<string, string>;
 }
 
 /**
