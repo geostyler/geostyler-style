@@ -26,6 +26,9 @@ jobs:
     - name: Check code 🔍
       run: bun run check
 
+    - name: Check schema 🟰
+      run: bun scripts/check-schema.js
+
     - name: Test code ✅
       run: bun test
 
