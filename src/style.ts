@@ -498,52 +498,43 @@ export interface TextSymbolizer extends BasePointSymbolizer {
    */
   graphic?: PointSymbolizer;
   /**
-   * Property relevant for SLD (GeoServer VendorOption `graphic-resize`).
    * How the `graphic` is resized to fit the label text.
    */
   graphicResize?: Expression<GraphicResizeType>;
   /**
-   * Property relevant for SLD (GeoServer VendorOption `graphic-margin`).
    * Space in pixels between the label text and the resized `graphic`,
    * in clockwise order: top, right, bottom, left.
    */
   graphicMargin?: [Expression<number>, Expression<number>, Expression<number>, Expression<number>];
   /**
-   * Property relevant for SLD (GeoServer VendorOption `group`).
    * If true, the geometries with the same label are grouped and labeled once.
    */
   group?: Expression<boolean>;
   /**
-   * Property relevant for SLD (GeoServer VendorOption `labelAllGroup`).
    * If true, every line of a group that cannot be merged into one line is labeled.
    * Requires `group`.
    */
   labelAllGroup?: Expression<boolean>;
   /**
-   * Property relevant for SLD (GeoServer VendorOption `spaceAround`).
    * Minimum distance in pixels between this label and the labels already placed.
    * Negative values allow labels to overlap by that amount.
    * Unlike `padding`, only the label being placed is padded.
    */
   spaceAround?: Expression<number>;
   /**
-   * Property relevant for SLD (GeoServer VendorOption `maxDisplacement`).
    * Maximum distance in pixels a label may be moved from its position to avoid
    * other labels.
    */
   maxDisplacement?: Expression<number>;
   /**
-   * Property relevant for SLD (GeoServer VendorOption `partials`).
    * If true, labels that only partially fit inside the rendered area are drawn.
    */
   partials?: Expression<boolean>;
   /**
-   * Property relevant for SLD (GeoServer VendorOption `followLine`).
    * If true, a label on a line follows the curves of the line.
    */
   followLine?: Expression<boolean>;
   /**
-   * Property relevant for SLD (GeoServer VendorOption `goodnessOfFit`).
    * Minimum share of the label, from 0 to 1, that has to be inside a polygon
    * for the label to be drawn.
    */
@@ -551,9 +542,8 @@ export interface TextSymbolizer extends BasePointSymbolizer {
 }
 
 /**
- * Property relevant for SLD (GeoServer VendorOption `graphic-resize`).
- * 'proportional' keeps the aspect ratio of the graphic, 'stretch' fits it to the
- * width and height of the label.
+ * How a graphic is resized to fit a label: 'none' keeps its size, 'proportional'
+ * keeps its aspect ratio and 'stretch' fits it to the width and height of the label.
  */
 export type GraphicResizeType = 'none' | 'proportional' | 'stretch';
 

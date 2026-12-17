@@ -21367,7 +21367,7 @@
                             "type": "boolean"
                         }
                     ],
-                    "description": "Property relevant for SLD (GeoServer VendorOption `followLine`).\nIf true, a label on a line follows the curves of the line."
+                    "description": "If true, a label on a line follows the curves of the line."
                 },
                 "font": {
                     "description": "An Array of fonts. Comparable to https://www.w3schools.com/cssref/pr_font_font-family.asp",
@@ -21675,7 +21675,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Property relevant for SLD (GeoServer VendorOption `goodnessOfFit`).\nMinimum share of the label, from 0 to 1, that has to be inside a polygon\nfor the label to be drawn."
+                    "description": "Minimum share of the label, from 0 to 1, that has to be inside a polygon\nfor the label to be drawn."
                 },
                 "graphic": {
                     "anyOf": [
@@ -21692,7 +21692,7 @@
                     "description": "A graphic displayed behind the label text, e.g. a highway shield."
                 },
                 "graphicMargin": {
-                    "description": "Property relevant for SLD (GeoServer VendorOption `graphic-margin`).\nSpace in pixels between the label text and the resized `graphic`,\nin clockwise order: top, right, bottom, left.",
+                    "description": "Space in pixels between the label text and the resized `graphic`,\nin clockwise order: top, right, bottom, left.",
                     "items": [
                         {
                             "anyOf": [
@@ -22221,7 +22221,7 @@
                             "type": "string"
                         }
                     ],
-                    "description": "Property relevant for SLD (GeoServer VendorOption `graphic-resize`).\nHow the `graphic` is resized to fit the label text."
+                    "description": "How the `graphic` is resized to fit the label text."
                 },
                 "group": {
                     "anyOf": [
@@ -22292,7 +22292,7 @@
                             "type": "boolean"
                         }
                     ],
-                    "description": "Property relevant for SLD (GeoServer VendorOption `group`).\nIf true, the geometries with the same label are grouped and labeled once."
+                    "description": "If true, the geometries with the same label are grouped and labeled once."
                 },
                 "haloBlur": {
                     "anyOf": [
@@ -22977,7 +22977,7 @@
                             "type": "boolean"
                         }
                     ],
-                    "description": "Property relevant for SLD (GeoServer VendorOption `labelAllGroup`).\nIf true, every line of a group that cannot be merged into one line is labeled.\nRequires `group`."
+                    "description": "If true, every line of a group that cannot be merged into one line is labeled.\nRequires `group`."
                 },
                 "letterSpacing": {
                     "anyOf": [
@@ -23459,7 +23459,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Property relevant for SLD (GeoServer VendorOption `maxDisplacement`).\nMaximum distance in pixels a label may be moved from its position to avoid\nother labels."
+                    "description": "Maximum distance in pixels a label may be moved from its position to avoid\nother labels."
                 },
                 "maxWidth": {
                     "anyOf": [
@@ -24250,7 +24250,7 @@
                             "type": "boolean"
                         }
                     ],
-                    "description": "Property relevant for SLD (GeoServer VendorOption `partials`).\nIf true, labels that only partially fit inside the rendered area are drawn."
+                    "description": "If true, labels that only partially fit inside the rendered area are drawn."
                 },
                 "perpendicularOffset": {
                     "anyOf": [
@@ -25146,7 +25146,7 @@
                             "type": "number"
                         }
                     ],
-                    "description": "Property relevant for SLD (GeoServer VendorOption `spaceAround`).\nMinimum distance in pixels between this label and the labels already placed.\nNegative values allow labels to overlap by that amount.\nUnlike `padding`, only the label being placed is padded."
+                    "description": "Minimum distance in pixels between this label and the labels already placed.\nNegative values allow labels to overlap by that amount.\nUnlike `padding`, only the label being placed is padded."
                 },
                 "transform": {
                     "anyOf": [
