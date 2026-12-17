@@ -2727,6 +2727,24 @@
             },
             "type": "object"
         },
+        "Fcentroid": {
+            "description": "Returns the centroid of the specified geometry.",
+            "properties": {
+                "args": {
+                    "items": [
+                        {}
+                    ],
+                    "maxItems": 1,
+                    "minItems": 1,
+                    "type": "array"
+                },
+                "name": {
+                    "const": "centroid",
+                    "type": "string"
+                }
+            },
+            "type": "object"
+        },
         "Fcos": {
             "description": "Returns the cosine of an angle expressed in radians",
             "properties": {
@@ -3307,6 +3325,24 @@
                 },
                 "name": {
                     "const": "double2bool",
+                    "type": "string"
+                }
+            },
+            "type": "object"
+        },
+        "FendPoint": {
+            "description": "Returns the end point of the specified geometry.",
+            "properties": {
+                "args": {
+                    "items": [
+                        {}
+                    ],
+                    "maxItems": 1,
+                    "minItems": 1,
+                    "type": "array"
+                },
+                "name": {
+                    "const": "endPoint",
                     "type": "string"
                 }
             },
@@ -6135,6 +6171,15 @@
                                     "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrStartsWith"
                                 },
                                 {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FstartPoint"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FendPoint"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcentroid"
+                                },
+                                {
                                     "type": [
                                         "null",
                                         "string",
@@ -6343,6 +6388,15 @@
                                 },
                                 {
                                     "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrStartsWith"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FstartPoint"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FendPoint"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcentroid"
                                 },
                                 {
                                     "type": [
@@ -9024,6 +9078,24 @@
                 },
                 "name": {
                     "const": "sqrt",
+                    "type": "string"
+                }
+            },
+            "type": "object"
+        },
+        "FstartPoint": {
+            "description": "Returns the start point of the specified geometry.",
+            "properties": {
+                "args": {
+                    "items": [
+                        {}
+                    ],
+                    "maxItems": 1,
+                    "minItems": 1,
+                    "type": "array"
+                },
+                "name": {
+                    "const": "startPoint",
                     "type": "string"
                 }
             },
@@ -12498,7 +12570,7 @@
                             "type": "string"
                         }
                     ],
-                    "description": "Part of the icon placed closest to the anchor. This may conflict with a set\noffset."
+                    "description": "Part of the Symbolizer placed closest to the anchor position of the label/icon/mark.\nThis may conflict with a set offset."
                 },
                 "avoidEdges": {
                     "anyOf": [
@@ -16565,6 +16637,76 @@
         "MarkSymbolizer": {
             "description": "MarkSymbolizer describes the style representation of POINT data, if styled as\nwith a regular geometry.",
             "properties": {
+                "anchor": {
+                    "anyOf": [
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcase"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fstep"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fproperty"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcustom"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FnumberFormat"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrAbbreviate"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrCapitalize"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrConcat"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrDefaultIfBlank"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrReplace"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrStripAccents"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrSubstring"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrSubstringStart"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrToLowerCase"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrToUpperCase"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrTrim"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoString"
+                        },
+                        {
+                            "enum": [
+                                "bottom",
+                                "bottom-left",
+                                "bottom-right",
+                                "center",
+                                "left",
+                                "right",
+                                "top",
+                                "top-left",
+                                "top-right"
+                            ],
+                            "type": "string"
+                        }
+                    ],
+                    "description": "Part of the Symbolizer placed closest to the anchor position of the label/icon/mark.\nThis may conflict with a set offset."
+                },
                 "avoidEdges": {
                     "anyOf": [
                         {
@@ -17778,7 +17920,7 @@
                     "description": "The color of the stroke represented as a hex-color string."
                 },
                 "strokeDasharray": {
-                    "description": "Encodes a dash pattern as an array of numbers. Odd-indexed numbers (first,\nthird, etc) determine the length in pixels to draw the line, and even-indexed\nnumbers (second, fourth, etc) determine the length in pixels to blank out\nthe line. \nIf the array is empty, no dash pattern will be applied.",
+                    "description": "Encodes a dash pattern as an array of numbers. Odd-indexed numbers (first,\nthird, etc) determine the length in pixels to draw the line, and even-indexed\nnumbers (second, fourth, etc) determine the length in pixels to blank out\nthe line.\nIf the array is empty, no dash pattern will be applied.",
                     "items": {
                         "anyOf": [
                             {
@@ -19800,6 +19942,15 @@
                                             "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrStartsWith"
                                         },
                                         {
+                                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstartPoint"
+                                        },
+                                        {
+                                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FendPoint"
+                                        },
+                                        {
+                                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcentroid"
+                                        },
+                                        {
                                             "type": [
                                                 "null",
                                                 "string",
@@ -20008,6 +20159,15 @@
                                         },
                                         {
                                             "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrStartsWith"
+                                        },
+                                        {
+                                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstartPoint"
+                                        },
+                                        {
+                                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FendPoint"
+                                        },
+                                        {
+                                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcentroid"
                                         },
                                         {
                                             "type": [
@@ -21006,7 +21166,7 @@
                             "type": "string"
                         }
                     ],
-                    "description": "The anchor position of the label referred to the center of the geometry."
+                    "description": "Part of the Symbolizer placed closest to the anchor position of the label/icon/mark.\nThis may conflict with a set offset."
                 },
                 "avoidEdges": {
                     "anyOf": [
@@ -23828,6 +23988,10 @@
                         }
                     ],
                     "description": "Defines whether the Symbolizer should be visible or not."
+                },
+                "wrap": {
+                    "description": "Wrap the text to not exceed the given length in pixels.",
+                    "type": "number"
                 }
             },
             "type": "object"
