@@ -21298,6 +21298,77 @@
                     ],
                     "description": "A color defined as a hex-color string."
                 },
+                "followLine": {
+                    "anyOf": [
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcase"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fstep"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fproperty"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcustom"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fall"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fany"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fbetween"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fdouble2bool"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FequalTo"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FgreaterThan"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FgreaterThanOrEqualTo"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fin"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FlessThan"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FlessThanOrEqualTo"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fnot"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FnotEqualTo"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FparseBoolean"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrEndsWith"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrEqualsIgnoreCase"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrMatches"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrStartsWith"
+                        },
+                        {
+                            "type": "boolean"
+                        }
+                    ],
+                    "description": "If true, a label on a line follows the curves of the line."
+                },
                 "font": {
                     "description": "An Array of fonts. Comparable to https://www.w3schools.com/cssref/pr_font_font-family.asp",
                     "items": {
@@ -21489,6 +21560,739 @@
                 },
                 "geometry": {
                     "description": "Defines which geometry to take or how to apply the geometry to this symbolizer."
+                },
+                "goodnessOfFit": {
+                    "anyOf": [
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcase"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fstep"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fproperty"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcustom"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fabs"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Facos"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fadd"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fasin"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fatan"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fatan2"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fceil"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcos"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fdiv"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fexp"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Ffloor"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Finterpolate"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Flog"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmax"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmin"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmodulo"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmul"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fpi"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fpow"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Frandom"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Frint"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fround"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fsin"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fsqrt"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrIndexOf"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrLastIndexOf"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrLength"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fsub"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Ftan"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoDegrees"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoNumber"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoRadians"
+                        },
+                        {
+                            "type": "number"
+                        }
+                    ],
+                    "description": "Minimum share of the label, from 0 to 1, that has to be inside a polygon\nfor the label to be drawn."
+                },
+                "graphic": {
+                    "anyOf": [
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/MarkSymbolizer"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/TextSymbolizer"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/IconSymbolizer"
+                        }
+                    ],
+                    "description": "A graphic displayed behind the label text, e.g. a highway shield."
+                },
+                "graphicMargin": {
+                    "description": "Space in pixels between the label text and the resized `graphic`,\nin clockwise order: top, right, bottom, left.",
+                    "items": [
+                        {
+                            "anyOf": [
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcase"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fstep"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fproperty"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcustom"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fabs"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Facos"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fadd"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fasin"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fatan"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fatan2"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fceil"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcos"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fdiv"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fexp"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Ffloor"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Finterpolate"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Flog"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmax"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmin"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmodulo"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmul"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fpi"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fpow"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Frandom"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Frint"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fround"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fsin"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fsqrt"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrIndexOf"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrLastIndexOf"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrLength"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fsub"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Ftan"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoDegrees"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoNumber"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoRadians"
+                                },
+                                {
+                                    "type": "number"
+                                }
+                            ]
+                        },
+                        {
+                            "anyOf": [
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcase"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fstep"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fproperty"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcustom"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fabs"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Facos"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fadd"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fasin"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fatan"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fatan2"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fceil"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcos"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fdiv"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fexp"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Ffloor"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Finterpolate"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Flog"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmax"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmin"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmodulo"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmul"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fpi"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fpow"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Frandom"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Frint"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fround"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fsin"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fsqrt"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrIndexOf"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrLastIndexOf"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrLength"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fsub"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Ftan"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoDegrees"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoNumber"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoRadians"
+                                },
+                                {
+                                    "type": "number"
+                                }
+                            ]
+                        },
+                        {
+                            "anyOf": [
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcase"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fstep"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fproperty"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcustom"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fabs"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Facos"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fadd"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fasin"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fatan"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fatan2"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fceil"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcos"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fdiv"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fexp"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Ffloor"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Finterpolate"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Flog"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmax"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmin"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmodulo"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmul"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fpi"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fpow"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Frandom"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Frint"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fround"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fsin"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fsqrt"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrIndexOf"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrLastIndexOf"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrLength"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fsub"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Ftan"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoDegrees"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoNumber"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoRadians"
+                                },
+                                {
+                                    "type": "number"
+                                }
+                            ]
+                        },
+                        {
+                            "anyOf": [
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcase"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fstep"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fproperty"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcustom"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fabs"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Facos"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fadd"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fasin"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fatan"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fatan2"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fceil"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcos"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fdiv"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fexp"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Ffloor"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Finterpolate"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Flog"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmax"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmin"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmodulo"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmul"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fpi"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fpow"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Frandom"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Frint"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fround"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fsin"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fsqrt"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrIndexOf"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrLastIndexOf"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrLength"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Fsub"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/Ftan"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoDegrees"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoNumber"
+                                },
+                                {
+                                    "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoRadians"
+                                },
+                                {
+                                    "type": "number"
+                                }
+                            ]
+                        }
+                    ],
+                    "maxItems": 4,
+                    "minItems": 4,
+                    "type": "array"
+                },
+                "graphicResize": {
+                    "anyOf": [
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcase"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fstep"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fproperty"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcustom"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FnumberFormat"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrAbbreviate"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrCapitalize"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrConcat"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrDefaultIfBlank"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrReplace"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrStripAccents"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrSubstring"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrSubstringStart"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrToLowerCase"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrToUpperCase"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrTrim"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoString"
+                        },
+                        {
+                            "enum": [
+                                "none",
+                                "proportional",
+                                "stretch"
+                            ],
+                            "type": "string"
+                        }
+                    ],
+                    "description": "How the `graphic` is resized to fit the label text."
+                },
+                "group": {
+                    "anyOf": [
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcase"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fstep"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fproperty"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcustom"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fall"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fany"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fbetween"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fdouble2bool"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FequalTo"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FgreaterThan"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FgreaterThanOrEqualTo"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fin"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FlessThan"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FlessThanOrEqualTo"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fnot"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FnotEqualTo"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FparseBoolean"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrEndsWith"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrEqualsIgnoreCase"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrMatches"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrStartsWith"
+                        },
+                        {
+                            "type": "boolean"
+                        }
+                    ],
+                    "description": "If true, the geometries with the same label are grouped and labeled once."
                 },
                 "haloBlur": {
                     "anyOf": [
@@ -22104,6 +22908,77 @@
                     ],
                     "description": "Template string where {{PROPERTYNAME}} can be used to be replaced by values\nfrom the dataset.\ne.g.: \"Name {{country_name}}\""
                 },
+                "labelAllGroup": {
+                    "anyOf": [
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcase"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fstep"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fproperty"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcustom"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fall"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fany"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fbetween"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fdouble2bool"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FequalTo"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FgreaterThan"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FgreaterThanOrEqualTo"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fin"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FlessThan"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FlessThanOrEqualTo"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fnot"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FnotEqualTo"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FparseBoolean"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrEndsWith"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrEqualsIgnoreCase"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrMatches"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrStartsWith"
+                        },
+                        {
+                            "type": "boolean"
+                        }
+                    ],
+                    "description": "If true, every line of a group that cannot be merged into one line is labeled.\nRequires `group`."
+                },
                 "letterSpacing": {
                     "anyOf": [
                         {
@@ -22469,6 +23344,122 @@
                         }
                     ],
                     "description": "Maximum angle change between adjacent characters in degrees."
+                },
+                "maxDisplacement": {
+                    "anyOf": [
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcase"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fstep"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fproperty"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcustom"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fabs"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Facos"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fadd"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fasin"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fatan"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fatan2"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fceil"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcos"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fdiv"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fexp"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Ffloor"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Finterpolate"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Flog"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmax"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmin"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmodulo"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmul"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fpi"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fpow"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Frandom"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Frint"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fround"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fsin"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fsqrt"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrIndexOf"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrLastIndexOf"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrLength"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fsub"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Ftan"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoDegrees"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoNumber"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoRadians"
+                        },
+                        {
+                            "type": "number"
+                        }
+                    ],
+                    "description": "Maximum distance in pixels a label may be moved from its position to avoid\nother labels."
                 },
                 "maxWidth": {
                     "anyOf": [
@@ -23190,6 +24181,77 @@
                     ],
                     "description": "Size of the additional area around the text bounding box used for detecting\nsymbol collisions."
                 },
+                "partials": {
+                    "anyOf": [
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcase"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fstep"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fproperty"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcustom"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fall"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fany"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fbetween"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fdouble2bool"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FequalTo"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FgreaterThan"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FgreaterThanOrEqualTo"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fin"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FlessThan"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FlessThanOrEqualTo"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fnot"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FnotEqualTo"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FparseBoolean"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrEndsWith"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrEqualsIgnoreCase"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrMatches"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrStartsWith"
+                        },
+                        {
+                            "type": "boolean"
+                        }
+                    ],
+                    "description": "If true, labels that only partially fit inside the rendered area are drawn."
+                },
                 "perpendicularOffset": {
                     "anyOf": [
                         {
@@ -23433,6 +24495,122 @@
                         }
                     ],
                     "description": "Specifies label placement relative to its geometry."
+                },
+                "priority": {
+                    "anyOf": [
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcase"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fstep"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fproperty"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcustom"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fabs"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Facos"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fadd"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fasin"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fatan"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fatan2"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fceil"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcos"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fdiv"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fexp"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Ffloor"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Finterpolate"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Flog"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmax"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmin"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmodulo"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmul"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fpi"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fpow"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Frandom"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Frint"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fround"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fsin"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fsqrt"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrIndexOf"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrLastIndexOf"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrLength"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fsub"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Ftan"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoDegrees"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoNumber"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoRadians"
+                        },
+                        {
+                            "type": "number"
+                        }
+                    ],
+                    "description": "The priority of the label when it competes with other labels for space.\nLabels with a higher priority are placed first."
                 },
                 "repeat": {
                     "anyOf": [
@@ -23853,6 +25031,122 @@
                         "px"
                     ],
                     "type": "string"
+                },
+                "spaceAround": {
+                    "anyOf": [
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcase"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fstep"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fproperty"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcustom"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fabs"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Facos"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fadd"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fasin"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fatan"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fatan2"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fceil"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fcos"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fdiv"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fexp"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Ffloor"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Finterpolate"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Flog"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmax"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmin"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmodulo"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fmul"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fpi"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fpow"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Frandom"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Frint"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fround"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fsin"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fsqrt"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrIndexOf"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrLastIndexOf"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FstrLength"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Fsub"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/Ftan"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoDegrees"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoNumber"
+                        },
+                        {
+                            "$ref": "http://geostyler/geostyler-style.json#/definitions/FtoRadians"
+                        },
+                        {
+                            "type": "number"
+                        }
+                    ],
+                    "description": "Minimum distance in pixels between this label and the labels already placed.\nNegative values allow labels to overlap by that amount.\nUnlike `padding`, only the label being placed is padded."
                 },
                 "transform": {
                     "anyOf": [

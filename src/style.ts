@@ -488,7 +488,64 @@ export interface TextSymbolizer extends BasePointSymbolizer {
    * Wrap the text to not exceed the given length in pixels.
    */
   wrap?: number;
+  /**
+   * The priority of the label when it competes with other labels for space.
+   * Labels with a higher priority are placed first.
+   */
+  priority?: Expression<number>;
+  /**
+   * A graphic displayed behind the label text, e.g. a highway shield.
+   */
+  graphic?: PointSymbolizer;
+  /**
+   * How the `graphic` is resized to fit the label text.
+   */
+  graphicResize?: Expression<GraphicResizeType>;
+  /**
+   * Space in pixels between the label text and the resized `graphic`,
+   * in clockwise order: top, right, bottom, left.
+   */
+  graphicMargin?: [Expression<number>, Expression<number>, Expression<number>, Expression<number>];
+  /**
+   * If true, the geometries with the same label are grouped and labeled once.
+   */
+  group?: Expression<boolean>;
+  /**
+   * If true, every line of a group that cannot be merged into one line is labeled.
+   * Requires `group`.
+   */
+  labelAllGroup?: Expression<boolean>;
+  /**
+   * Minimum distance in pixels between this label and the labels already placed.
+   * Negative values allow labels to overlap by that amount.
+   * Unlike `padding`, only the label being placed is padded.
+   */
+  spaceAround?: Expression<number>;
+  /**
+   * Maximum distance in pixels a label may be moved from its position to avoid
+   * other labels.
+   */
+  maxDisplacement?: Expression<number>;
+  /**
+   * If true, labels that only partially fit inside the rendered area are drawn.
+   */
+  partials?: Expression<boolean>;
+  /**
+   * If true, a label on a line follows the curves of the line.
+   */
+  followLine?: Expression<boolean>;
+  /**
+   * Minimum share of the label, from 0 to 1, that has to be inside a polygon
+   * for the label to be drawn.
+   */
+  goodnessOfFit?: Expression<number>;
 }
+
+/**
+ * How a graphic is resized to fit a label: 'none' keeps its size, 'proportional'
+ * keeps its aspect ratio and 'stretch' fits it to the width and height of the label.
+ */
+export type GraphicResizeType = 'none' | 'proportional' | 'stretch';
 
 /**
  * Configuration for a sprite image.
